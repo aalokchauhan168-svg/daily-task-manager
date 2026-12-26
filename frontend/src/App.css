@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+header h1 {
+  font-size: 32px;
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #64748b;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.container h2 {
+  margin-bottom: 20px;
+}
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  min-width: 0;
+}
+
+button {
+  padding: 11px 16px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.stats div {
+  background: #eff6ff;
+  padding: 20px 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stats h3 {
+  font-size: 26px;
+  color: #2563eb;
+  margin-bottom: 5px;
+}
+
+.stats p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.empty {
+  color: #94a3b8;
+  text-align: center;
+  padding: 25px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  margin-bottom: 12px;
+}
+
+.task-item span {
+  overflow-wrap: anywhere;
+}
+
+.task-item button {
+  margin-left: 5px;
+  font-size: 12px;
+}
+
+.task-item .delete {
+  background: #dc2626;
+}
+
+.task-item .done {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+@media (max-width: 500px) {
+  .app {
+    padding: 20px 10px;
+  }
+
+  .container {
+    padding: 18px;
+  }
+
+  .task-input {
+    flex-direction: column;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-item button {
+    margin: 5px 5px 0 0;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+}
